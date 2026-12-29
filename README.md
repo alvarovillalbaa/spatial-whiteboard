@@ -97,3 +97,5 @@ for arbitrary external files. Undo/redo retains at most 20 prior states.
 
 See [product scope](docs/specs/product.md), [core contract](docs/specs/core-contract.md),
 [architecture](docs/architecture.md), and the [source receipt](docs/results/2026/10-27/initial-source.md).
+
+[References](REFERENCES.md) · [Sources](SOURCES.md) · [Evidence limits](GAPS.md)
