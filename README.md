@@ -9,6 +9,16 @@ The source has passed 85 core/app-less editor checks and an unsigned generic
 visionOS Simulator build. App launch and device execution remain unverified;
 this is not an installed or distributed application.
 
+**Try multi-selection and undo before opening the visionOS project.**
+
+[Download the native source ZIP](https://github.com/alvarovillalbaa/spatial-whiteboard/archive/refs/heads/main.zip) · [Offline exercise](docs/launch/index.html) · [Watch the 30-second walkthrough](docs/launch/demo.mp4) · [Five workflows](docs/launch/use-cases.md) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+
+[![Spatial Whiteboard offline exercise showing how to select objects, move them together and undo the whole change in one step.](docs/launch/preview.png)](docs/launch/demo.mp4)
+
+**Try the example.** Download [index.html](docs/launch/index.html) using **Download raw file** and open it locally without an account or API key. Both the video and the interactive example show a browser exercise. It starts with three example shapes on a bounded demonstration canvas. Native boards start empty. The exercise does not open or save `.spatialboard` documents.
+
+**Source only.** With Xcode 16+, a visionOS SDK and the storage checks satisfied, run `./script/check_native.sh visionos-simulator` from the extracted source. This builds an unsigned generic target without installing or launching the app. See [Source and checks](#source-and-checks).
+
 ## Workflow
 
 Create or open a `.spatialboard` document through the native document browser.
